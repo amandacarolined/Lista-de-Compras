@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quicklist</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Compras da semana</h1>
+        <p id="items-count">Nenhum item na lista</p>
+      </header>
+
+      <!-- Formulário para adicionar um novo item -->
+      <form id="add-form">
+        <input
+          id="item-name"
+          type="text"
+          placeholder="Adicione um novo item"
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Adicionar item</button>
+      </form>
+
+      <!-- Lista de itens (preenchida pelo JavaScript) -->
+      <ul id="list"></ul>
+
+      <p id="empty" class="empty">Sua lista está vazia. Adicione o primeiro item acima.</p>
+    </main>
+
+    <!-- Aviso que aparece quando um item é removido -->
+    <div id="toast" class="toast" role="status">
+      <span>O item foi removido da lista</span>
+      <button type="button" id="toast-close" aria-label="Fechar aviso">✕</button>
+    </div>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
